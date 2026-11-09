@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Employer-sponsored mental health and wellbeing benefits for the workplace",
   "you": "Spring Health",
-  "generated": "2026-11-02T15:58:15+00:00",
+  "generated": "2026-11-09T16:28:21+00:00",
   "state_updated": "2026-10-20T01:20:12+00:00",
   "repo": "nico497/Spring-health"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Spring Health",
-   "tracked": 761,
-   "considered": 703,
+   "tracked": 764,
+   "considered": 706,
    "own_pricing": null,
    "hubs": [
     "https://www.springhealth.com/case-studies",
@@ -53,8 +53,8 @@
   },
   {
    "name": "Lyra Health",
-   "tracked": 809,
-   "considered": 770,
+   "tracked": 820,
+   "considered": 781,
    "own_pricing": null,
    "hubs": [
     "https://www.lyrahealth.com/customer-stories/"
@@ -92,7 +92,7 @@
   },
   {
    "name": "TELUS Health (LifeWorks)",
-   "tracked": 1184,
+   "tracked": 1185,
    "considered": 595,
    "own_pricing": null,
    "hubs": []
@@ -119,7 +119,7 @@
  "excluded": {
   "webinars, glossary, events and category pages": 267,
   "templated pages": 550,
-  "translated pages": 194
+  "translated pages": 195
  },
  "pages": [
   {
