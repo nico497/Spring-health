@@ -2,7 +2,7 @@
  "meta": {
   "title": "Competitor Radar",
   "niche": "Employer-sponsored mental health and wellbeing benefits for the workplace",
-  "updated": "2026-11-23T18:10:59+00:00",
+  "updated": "2026-11-30T19:15:10+00:00",
   "window_days": 30,
   "repo": "nico497/Spring-health",
   "first_run": true,
@@ -10,11 +10,11 @@
    "classify: Anthropic API 401: invalid x-api-key",
    "analysis: Anthropic API 401: invalid x-api-key"
   ],
-  "pending": 310,
+  "pending": 246,
   "analysis_stale": true,
   "per_run": 200,
   "tracking_since": "2026-10-20T01:20:12+00:00",
-  "tracking_days": 34
+  "tracking_days": 41
  },
  "types": [
   [
@@ -145,23 +145,23 @@
    "name": "Spring Health",
    "site": "https://www.springhealth.com",
    "you": true,
-   "n": 175,
-   "site_pages": 776,
-   "n_prev": 393,
-   "refreshed": 151,
+   "n": 208,
+   "site_pages": 777,
+   "n_prev": 318,
+   "refreshed": 184,
    "mix": {
     "compare": 2,
-    "howto": 97,
+    "howto": 99,
     "list": 5,
     "research": 2,
-    "case": 5,
+    "case": 6,
     "opinion": 31,
     "news": 7,
     "landing": 2
    },
    "stages": {
-    "learning": 128,
-    "comparing": 8,
+    "learning": 130,
+    "comparing": 9,
     "buying": 3,
     "customers": 12
    },
@@ -172,18 +172,18 @@
     "starting therapy for the first time",
     "supporting highly sensitive employees workplace"
    ],
-   "unclassified": 131,
+   "unclassified": 160,
    "removed": 1,
    "removed_titles": [
     "Grow with spring practice"
    ],
    "new": 24,
-   "updated": 151,
+   "updated": 184,
    "bulk": [
     {
      "type": "edit",
      "day": "2026-11-10",
-     "pages": 139
+     "pages": 138
     }
    ],
    "programmatic": [],
@@ -191,9 +191,9 @@
    "error": null,
    "method": "sitemap",
    "url": "https://www.springhealth.com/sitemap.xml",
-   "pages": 776,
+   "pages": 775,
    "undated": 0,
-   "new_urls": 11,
+   "new_urls": 1,
    "play": "Huge library of how-to and opinion pages, now refreshed in bulk rather than expanded.",
    "aimed": "HR leaders and employees researching topics"
   },
@@ -202,22 +202,22 @@
    "site": "https://www.lyrahealth.com",
    "you": false,
    "n": 73,
-   "site_pages": 823,
-   "n_prev": 33,
-   "refreshed": 55,
+   "site_pages": 815,
+   "n_prev": 68,
+   "refreshed": 57,
    "mix": {
     "compare": 0,
-    "howto": 26,
+    "howto": 25,
     "list": 0,
-    "research": 12,
+    "research": 13,
     "case": 5,
     "opinion": 5,
     "news": 1,
     "landing": 3
    },
    "stages": {
-    "learning": 32,
-    "comparing": 10,
+    "learning": 31,
+    "comparing": 11,
     "buying": 10,
     "customers": 0
    },
@@ -226,25 +226,27 @@
     "employee benefits navigation with ai",
     "peer support programs first responders",
     "world mental health day resources",
-    "extending mental health capacity in health systems"
+    "workforce mental health business impact"
    ],
    "unclassified": 21,
-   "removed": 4,
+   "removed": 12,
    "removed_titles": [
     "Payment failed",
     "Payment confirmation",
+    "Speakers",
+    "Faq",
+    "Agenda",
+    "Breakthrough 2026",
+    "Webinar on demand",
+    "Webinar",
+    "Platform",
     "Gratitude and happiness",
+    "How couple therapy keeps our marriage strong",
     "Consent for Substance Use Professional Evaluation and Other Participation Terms"
    ],
-   "new": 20,
-   "updated": 53,
-   "bulk": [
-    {
-     "type": "edit",
-     "day": "2026-10-30",
-     "pages": 29
-    }
-   ],
+   "new": 18,
+   "updated": 55,
+   "bulk": [],
    "programmatic": [],
    "ok": true,
    "error": null,
@@ -252,7 +254,7 @@
    "url": "https://www.lyrahealth.com/sitemap.xml",
    "pages": 815,
    "undated": 0,
-   "new_urls": 5,
+   "new_urls": 0,
    "play": "New 2027 trends research in many versions, plus CFO and consultant angles and AI pieces.",
    "aimed": "HR, finance, consultants, health systems"
   },
@@ -391,22 +393,22 @@
    "name": "Talkspace for Business",
    "site": "https://business.talkspace.com",
    "you": false,
-   "n": 8,
+   "n": 7,
    "site_pages": 353,
-   "n_prev": 13,
-   "refreshed": 7,
+   "n_prev": 6,
+   "refreshed": 8,
    "mix": {
     "compare": 1,
     "howto": 3,
     "list": 0,
-    "research": 1,
+    "research": 0,
     "case": 0,
     "opinion": 0,
     "news": 0,
     "landing": 2
    },
    "stages": {
-    "learning": 4,
+    "learning": 3,
     "comparing": 1,
     "buying": 2,
     "customers": 0
@@ -421,7 +423,7 @@
    "unclassified": 7,
    "removed": 0,
    "removed_titles": [],
-   "new": 2,
+   "new": 1,
    "updated": 6,
    "bulk": [],
    "programmatic": [],
@@ -431,7 +433,7 @@
    "url": "https://business.talkspace.com/sitemap.xml",
    "pages": 353,
    "undated": 0,
-   "new_urls": 7,
+   "new_urls": 0,
    "play": "A few guides on managed and integrated behavioral care, plus one payer report.",
    "aimed": "Health plans and payers"
   },
@@ -439,10 +441,10 @@
    "name": "TELUS Health (LifeWorks)",
    "site": "https://www.telushealth.com",
    "you": false,
-   "n": 7,
-   "site_pages": 1197,
-   "n_prev": 4,
-   "refreshed": 5,
+   "n": 8,
+   "site_pages": 1198,
+   "n_prev": 5,
+   "refreshed": 6,
    "mix": {
     "compare": 0,
     "howto": 7,
@@ -466,11 +468,11 @@
     "onboarding new managers transition",
     "building international wellbeing programs"
    ],
-   "unclassified": 0,
+   "unclassified": 1,
    "removed": 0,
    "removed_titles": [],
    "new": 2,
-   "updated": 5,
+   "updated": 6,
    "bulk": [],
    "programmatic": [
     {
@@ -488,14 +490,252 @@
    "error": null,
    "method": "sitemap",
    "url": "https://www.telushealth.com/sitemap.xml",
-   "pages": 1197,
-   "undated": 1197,
-   "new_urls": 0,
+   "pages": 1198,
+   "undated": 1198,
+   "new_urls": 1,
    "play": "Small batch of Italian and Spanish pages on managers, coaching and healthy habits.",
    "aimed": "Non-English-speaking HR and managers"
   }
  ],
  "pages": [
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/4-ways-compass-leverages-measurement-based-care",
+   "title": "Bridging the Gap: 4 Ways Compass Leverages Measurement-Based Care",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2023-09-28T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Measurement-based care in mental healthcare",
+   "search": "measurement-based care mental health",
+   "why": "Educates employers and health plans on MBC benefits while showcasing Compass platform capabilities."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/5-pillars-of-integrating-ai-in-mental-health",
+   "title": "Building trust through technology: 5 pillars of integrating AI in mental health",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2025-02-13T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "opinion",
+   "stage": "learning",
+   "topic": "AI ethics in mental healthcare",
+   "search": "AI mental health platform trust privacy",
+   "why": "Positions Spring Health as thought leader on responsible AI in mental health."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/5-ways-to-support-employees-dealing-with-teen-at-risk-behavior",
+   "title": "5 Ways to Support Employees Dealing with Teen At-Risk Behavior",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2024-02-28T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Supporting employees with struggling teens",
+   "search": "how to support employees struggling teen behavior",
+   "why": "Educates HR leaders on family wellness as workplace issue and Spring Health's role in addressing it."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/client-resistance",
+   "title": "Client Resistance Is a Natural Part of the Therapeutic Process. Here’s How You Can Work Through It.",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2024-06-14T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Managing client resistance in therapy",
+   "search": "how to manage client resistance therapy",
+   "why": "Positions Spring Health as expert resource for therapists managing common clinical challenges."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/creating-integrated-patient-centered-continuum-of-care",
+   "title": "6 Pillars of Creating a Patient-Centered, Integrated Continuum of Care",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2024-06-05T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "opinion",
+   "stage": "learning",
+   "topic": "patient-centered integrated continuum of care",
+   "search": "continuum of care behavioral healthcare",
+   "why": "Establishes thought leadership on integrated mental healthcare systems and Spring Health's framework."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/ehr-designed-in-collaboration-with-clinicians",
+   "title": "Introducing Compass: An EHR Designed in Collaboration with Clinicians",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2022-11-15T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "news",
+   "stage": "buying",
+   "topic": "Compass EHR platform for mental health providers",
+   "search": "mental health EHR for clinicians",
+   "why": "Announces new product feature to attract mental health providers to platform."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/electronic-health-record-compass-ai-continuous-care",
+   "title": "Spring Health’s Electronic Health Record, Compass, launches AI-driven insights to support the delivery of continuous care",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2025-09-23T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "news",
+   "stage": "customers",
+   "topic": "AI-driven continuous care EHR",
+   "search": "Compass EHR AI continuous care",
+   "why": "Announces Compass EHR AI feature update to existing customers and prospects interested in product innovation."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/enhance-client-care-at-your-mental-health-practice",
+   "title": "No More No-Shows: How to Enhance Client Care at Your Mental Health Practice",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2023-07-27T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Reduce no-shows mental health practice",
+   "search": "how to reduce no-shows mental health practice",
+   "why": "Builds trust with independent therapists and clinic owners as trusted advisor."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/family-mental-health-workplace",
+   "title": "What Happens at Home Doesn’t Stay There: Why Family Mental Health Is a Workplace Priority",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2025-06-02T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "opinion",
+   "stage": "learning",
+   "topic": "Family mental health workplace benefits",
+   "search": "family mental health workplace benefits",
+   "why": "Educates HR leaders on why family wellbeing affects employee productivity and retention."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/holiday-stress",
+   "title": "A Therapist’s Guide for Surviving Holiday Stress",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2023-11-03T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Managing holiday stress at work",
+   "search": "how to manage holiday stress workplace",
+   "why": "Educates HR leaders on supporting employees through holidays, positioning Spring Health as workplace mental health expert."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/how-a-continuum-of-care-makes-behavioral-healthcare-work",
+   "title": "Building a Path to Better Care: How a Continuum of Care Makes Behavioral Healthcare Work",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2025-01-22T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Continuum of care behavioral healthcare",
+   "search": "continuum of care behavioral healthcare",
+   "why": "Educates HR buyers on fragmented care problems and Spring's solution approach."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/how-ai-helps-mental-health-providers",
+   "title": "Less Admin, More Care: How AI Helps Mental Health Providers Focus on Patients",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2025-03-13T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "AI mental health providers admin burden",
+   "search": "how AI helps mental health providers",
+   "why": "Educates providers on AI benefits to reduce administrative work and improve patient care."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/how-innovative-eaps-stack-up-against-traditional",
+   "title": "EAPs: How Innovative Solutions Stack Up Against Traditional Ones",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2022-05-31T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "compare",
+   "stage": "comparing",
+   "topic": "EAPs traditional vs innovative",
+   "search": "traditional EAP vs innovative EAP",
+   "why": "Positions Spring Health's EAP against legacy competitors to persuade evaluating HR leaders."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/how-innovative-mental-health-solutions-drive-utilization",
+   "title": "How innovative EAPs break down barriers to mental health and drive up utilization",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2025-10-09T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "howto",
+   "stage": "comparing",
+   "topic": "EAP utilization barriers mental health",
+   "search": "how to increase EAP utilization rates",
+   "why": "Positions Spring Health's EAP against traditional models by showing higher utilization rates and better outcomes."
+  },
+  {
+   "site": "Spring Health",
+   "url": "https://www.springhealth.com/blog/how-nuvance-health-is-embracing-neurodiversity",
+   "title": "Words Matter: How Nuvance Health Is Embracing Neurodiversity for a Brighter Organizational Future",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2024-04-03T00:00:00+00:00",
+   "first_seen": "2026-10-20T01:20:12+00:00",
+   "type": "case",
+   "stage": "learning",
+   "topic": "Embracing neurodiversity in workplace",
+   "search": "neurodiversity workplace benefits inclusion",
+   "why": "Establishes thought leadership on neurodiversity ROI to HR leaders exploring wellbeing initiatives."
+  },
+  {
+   "site": "Lyra Health",
+   "url": "https://www.lyrahealth.com/webinar/bc-trends/",
+   "title": "The 2027 Playbook: Advising Clients When Mental Health Is a Performance Strategy",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2026-10-20T03:03:12+00:00",
+   "first_seen": "2026-10-26T13:05:13+00:00",
+   "type": "opinion",
+   "stage": "comparing",
+   "topic": "Mental health trends workforce strategy",
+   "search": "mental health benefits strategy 2027",
+   "why": "Positions Lyra as thought leader on workforce mental health ROI to benefit consultants evaluating vendors."
+  },
+  {
+   "site": "TELUS Health (LifeWorks)",
+   "url": "https://www.telushealth.com/it-it/resources/executive-coaching-come-funziona",
+   "title": "Executive coaching: cos'è, come funziona e quando serve | TELUS Health",
+   "date": "2026-11-30T19:15:10+00:00",
+   "kind": "updated",
+   "published": "2026-11-09T23:00:00+00:00",
+   "first_seen": "2026-11-16T15:48:49+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Executive coaching for managers and leaders",
+   "search": "executive coaching what is how does it work",
+   "why": "Educates HR buyers about executive coaching as a leadership development solution for their workforce."
+  },
   {
    "site": "Spring Health",
    "url": "https://www.springhealth.com/blog/new-care-team-platform-making-therapists-lives-easier",
@@ -540,20 +780,6 @@
   },
   {
    "site": "Lyra Health",
-   "url": "https://www.lyrahealth.com/blog/mental-fitness/",
-   "title": "Mental fitness",
-   "date": "2026-11-23T18:10:59+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "mental fitness wellness",
-   "search": "what is mental fitness",
-   "why": "Establishes thought leadership on mental wellness to attract early-stage research."
-  },
-  {
-   "site": "Lyra Health",
    "url": "https://www.lyrahealth.com/blog/journaling-for-mental-health/",
    "title": "Journaling for Mental Health: Simple Practices for Healing",
    "date": "2026-11-23T18:10:59+00:00",
@@ -579,48 +805,6 @@
    "topic": "employer mental health benefits case study",
    "search": "mental health benefits for employees",
    "why": "Demonstrates ROI and impact for HR buyers evaluating employee wellbeing solutions."
-  },
-  {
-   "site": "Talkspace for Business",
-   "url": "https://business.talkspace.com/ai-products",
-   "title": "Tee by Talkspace For Organizations | AI Mental Health Companion",
-   "date": "2026-11-23T18:10:59+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "AI mental health companion for employers",
-   "search": "AI mental health support workplace employees",
-   "why": "Positions their new AI product as clinically superior alternative to standard chatbots."
-  },
-  {
-   "site": "Talkspace for Business",
-   "url": "https://business.talkspace.com/articles/managed-behavioral-healthcare-guide",
-   "title": "Managed Behavioral Healthcare: A Complete Guide — Talkspace",
-   "date": "2026-11-23T18:10:59+00:00",
-   "kind": "updated",
-   "published": "2026-09-28T19:30:46+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Managed behavioral healthcare guide",
-   "search": "what is managed behavioral healthcare",
-   "why": "Educates HR and benefits decision-makers exploring mental health solutions."
-  },
-  {
-   "site": "Talkspace for Business",
-   "url": "https://business.talkspace.com/articles/women-behavioral-health-programs",
-   "title": "Women's Behavioral Health Programs — Talkspace",
-   "date": "2026-11-23T18:10:59+00:00",
-   "kind": "updated",
-   "published": "2026-09-28T19:30:15+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Women's behavioral health programs",
-   "search": "women's behavioral health programs for health plans",
-   "why": "Educates health plan buyers on women's mental health needs and program design benefits."
   },
   {
    "site": "Lyra Health",
@@ -946,20 +1130,6 @@
   },
   {
    "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/4-ways-compass-leverages-measurement-based-care",
-   "title": "Bridging the Gap: 4 Ways Compass Leverages Measurement-Based Care",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2023-09-28T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Measurement-based care in mental healthcare",
-   "search": "measurement-based care mental health",
-   "why": "Educates employers and health plans on MBC benefits while showcasing Compass platform capabilities."
-  },
-  {
-   "site": "Spring Health",
    "url": "https://www.springhealth.com/blog/4-ways-employee-promotions-can-benefit-your-organization",
    "title": "4 Ways Employee Promotions Can Benefit Your Organization",
    "date": "2026-11-16T15:48:49+00:00",
@@ -985,20 +1155,6 @@
    "topic": "Tax preparation for mental health clinicians",
    "search": "how to prepare for tax season clinician",
    "why": "Builds trust with healthcare provider community through practical financial guidance."
-  },
-  {
-   "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/5-pillars-of-integrating-ai-in-mental-health",
-   "title": "Building trust through technology: 5 pillars of integrating AI in mental health",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2025-02-13T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "AI ethics in mental healthcare",
-   "search": "AI mental health platform trust privacy",
-   "why": "Positions Spring Health as thought leader on responsible AI in mental health."
   },
   {
    "site": "Spring Health",
@@ -1055,20 +1211,6 @@
    "topic": "Boost team morale workplace",
    "search": "how to boost team morale workplace",
    "why": "Educates HR leaders on morale tactics tied to mental health awareness."
-  },
-  {
-   "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/5-ways-to-support-employees-dealing-with-teen-at-risk-behavior",
-   "title": "5 Ways to Support Employees Dealing with Teen At-Risk Behavior",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2024-02-28T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Supporting employees with struggling teens",
-   "search": "how to support employees struggling teen behavior",
-   "why": "Educates HR leaders on family wellness as workplace issue and Spring Health's role in addressing it."
   },
   {
    "site": "Spring Health",
@@ -1618,20 +1760,6 @@
   },
   {
    "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/client-resistance",
-   "title": "Client Resistance Is a Natural Part of the Therapeutic Process. Here’s How You Can Work Through It.",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2024-06-14T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Managing client resistance in therapy",
-   "search": "how to manage client resistance therapy",
-   "why": "Positions Spring Health as expert resource for therapists managing common clinical challenges."
-  },
-  {
-   "site": "Spring Health",
    "url": "https://www.springhealth.com/blog/coming-out-in-the-workplace-belonging-psychological-safety",
    "title": "Coming Out in the Workplace: The Importance of Belonging and Psychological Safety",
    "date": "2026-11-16T15:48:49+00:00",
@@ -1783,20 +1911,6 @@
    "topic": "Creating inclusive workplaces mental health",
    "search": "how to create inclusive workplace mental health",
    "why": "Educates HR leaders on mental health inclusion strategy, positioning Spring Health as expert guide."
-  },
-  {
-   "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/creating-integrated-patient-centered-continuum-of-care",
-   "title": "6 Pillars of Creating a Patient-Centered, Integrated Continuum of Care",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2024-06-05T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "patient-centered integrated continuum of care",
-   "search": "continuum of care behavioral healthcare",
-   "why": "Establishes thought leadership on integrated mental healthcare systems and Spring Health's framework."
   },
   {
    "site": "Spring Health",
@@ -2010,20 +2124,6 @@
   },
   {
    "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/ehr-designed-in-collaboration-with-clinicians",
-   "title": "Introducing Compass: An EHR Designed in Collaboration with Clinicians",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2022-11-15T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "news",
-   "stage": "buying",
-   "topic": "Compass EHR platform for mental health providers",
-   "search": "mental health EHR for clinicians",
-   "why": "Announces new product feature to attract mental health providers to platform."
-  },
-  {
-   "site": "Spring Health",
    "url": "https://www.springhealth.com/blog/election-toolkit-for-an-inclusive-workplace",
    "title": "From the Ballot to the Office: Building an Election Toolkit for an Inclusive Workplace",
    "date": "2026-11-16T15:48:49+00:00",
@@ -2035,20 +2135,6 @@
    "topic": "Election toolkit inclusive workplace",
    "search": "election toolkit inclusive workplace",
    "why": "Positions Spring Health as thought leader on managing employee wellbeing during politically divisive periods."
-  },
-  {
-   "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/electronic-health-record-compass-ai-continuous-care",
-   "title": "Spring Health’s Electronic Health Record, Compass, launches AI-driven insights to support the delivery of continuous care",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2025-09-23T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "AI-driven continuous care EHR",
-   "search": "Compass EHR AI continuous care",
-   "why": "Announces Compass EHR AI feature update to existing customers and prospects interested in product innovation."
   },
   {
    "site": "Spring Health",
@@ -2276,20 +2362,6 @@
   },
   {
    "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/enhance-client-care-at-your-mental-health-practice",
-   "title": "No More No-Shows: How to Enhance Client Care at Your Mental Health Practice",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2023-07-27T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Reduce no-shows mental health practice",
-   "search": "how to reduce no-shows mental health practice",
-   "why": "Builds trust with independent therapists and clinic owners as trusted advisor."
-  },
-  {
-   "site": "Spring Health",
    "url": "https://www.springhealth.com/blog/ensuring-safety-in-telehealth-a-guide-to-high-risk-mental-health-cases",
    "title": "Ensuring Safety in Telehealth: A Guide to High-Risk Mental Health Cases",
    "date": "2026-11-16T15:48:49+00:00",
@@ -2343,20 +2415,6 @@
    "topic": "Family mental health impact on employees",
    "search": "how family mental health affects employees",
    "why": "Educates HR leaders on family mental health issues affecting worker productivity and retention."
-  },
-  {
-   "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/family-mental-health-workplace",
-   "title": "What Happens at Home Doesn’t Stay There: Why Family Mental Health Is a Workplace Priority",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2025-06-02T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "Family mental health workplace benefits",
-   "search": "family mental health workplace benefits",
-   "why": "Educates HR leaders on why family wellbeing affects employee productivity and retention."
   },
   {
    "site": "Spring Health",
@@ -2696,20 +2754,6 @@
   },
   {
    "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/how-a-continuum-of-care-makes-behavioral-healthcare-work",
-   "title": "Building a Path to Better Care: How a Continuum of Care Makes Behavioral Healthcare Work",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2025-01-22T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Continuum of care behavioral healthcare",
-   "search": "continuum of care behavioral healthcare",
-   "why": "Educates HR buyers on fragmented care problems and Spring's solution approach."
-  },
-  {
-   "site": "Spring Health",
    "url": "https://www.springhealth.com/blog/how-a-critical-incident-response-plan-protects-employee-well-being",
    "title": "How a Critical Incident Response Plan Protects Employee Well-Being During Crises: 4 Strategies to Strengthen Your Approach",
    "date": "2026-11-16T15:48:49+00:00",
@@ -2721,20 +2765,6 @@
    "topic": "critical incident response plans workplace",
    "search": "critical incident response plan employee wellbeing",
    "why": "Educates HR leaders on crisis management before they need solutions."
-  },
-  {
-   "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/how-ai-helps-mental-health-providers",
-   "title": "Less Admin, More Care: How AI Helps Mental Health Providers Focus on Patients",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2025-03-13T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "AI mental health providers admin burden",
-   "search": "how AI helps mental health providers",
-   "why": "Educates providers on AI benefits to reduce administrative work and improve patient care."
   },
   {
    "site": "Spring Health",
@@ -2780,20 +2810,6 @@
   },
   {
    "site": "Lyra Health",
-   "url": "https://www.lyrahealth.com/resources/guide/extending-mental-health-capacity-in-health-systems/",
-   "title": "Extending Mental Health Capacity in Health Systems",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2026-09-28T19:48:42+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "buying",
-   "topic": "Extending mental health capacity in health systems",
-   "search": "mental health capacity health systems",
-   "why": "Educates health system leaders on solving capacity gaps with external mental health partners."
-  },
-  {
-   "site": "Lyra Health",
    "url": "https://www.lyrahealth.com/resources/guide/beyond-productivity-protecting-workforce-well-being-in-the-age-of-ai/",
    "title": "The Human Side of AI: Designing Work for Sustainable Performance",
    "date": "2026-11-16T15:48:49+00:00",
@@ -2819,34 +2835,6 @@
    "topic": "Manager training for employee wellbeing",
    "search": "manager training for engagement and retention",
    "why": "Educates HR buyers on manager training's role in mental health and retention."
-  },
-  {
-   "site": "Talkspace for Business",
-   "url": "https://business.talkspace.com/articles/behavioral-healthcare-solutions-health-plans",
-   "title": "Behavioral Healthcare Solutions Guide — Talkspace",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2026-09-28T19:32:09+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "behavioral healthcare solutions health plans",
-   "search": "behavioral healthcare solutions health plans compare",
-   "why": "Helps health plan executives evaluate and compare behavioral healthcare vendors for member coverage."
-  },
-  {
-   "site": "Talkspace for Business",
-   "url": "https://business.talkspace.com/articles/integrated-behavioral-healthcare-services",
-   "title": "Integrated Behavioral Healthcare Services Guide — Talkspace",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "updated",
-   "published": "2026-09-28T19:31:19+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Integrated behavioral healthcare services",
-   "search": "integrated behavioral healthcare services",
-   "why": "Educates HR buyers on coordinated mental health care benefits design and implementation."
   },
   {
    "site": "TELUS Health (LifeWorks)",
@@ -2975,20 +2963,6 @@
    "why": "Educates managers on how leadership behaviors impact employee mental health and wellbeing."
   },
   {
-   "site": "TELUS Health (LifeWorks)",
-   "url": "https://www.telushealth.com/it-it/resources/executive-coaching-come-funziona",
-   "title": "Executive coaching: cos'è, come funziona e quando serve | TELUS Health",
-   "date": "2026-11-16T15:48:49+00:00",
-   "kind": "new",
-   "published": "2026-11-09T23:00:00+00:00",
-   "first_seen": "2026-11-16T15:48:49+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Executive coaching for managers and leaders",
-   "search": "executive coaching what is how does it work",
-   "why": "Educates HR buyers about executive coaching as a leadership development solution for their workforce."
-  },
-  {
    "site": "Spring Health",
    "url": "https://www.springhealth.com/blog/how-hr-leaders-build-mentally-healthier-workplaces",
    "title": "How HR Leaders Are Navigating the ‘Impossible’ to Build Mentally Healthier Workplaces",
@@ -3029,20 +3003,6 @@
    "topic": "Mental health support for journalists",
    "search": "mental health programs for journalists",
    "why": "Shows how Hearst uses Spring Health to support employee mental health and builds trust with HR leaders."
-  },
-  {
-   "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/how-nuvance-health-is-embracing-neurodiversity",
-   "title": "Words Matter: How Nuvance Health Is Embracing Neurodiversity for a Brighter Organizational Future",
-   "date": "2026-11-10T18:35:18+00:00",
-   "kind": "bulk",
-   "published": "2024-04-03T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "case",
-   "stage": "learning",
-   "topic": "Embracing neurodiversity in workplace",
-   "search": "neurodiversity workplace benefits inclusion",
-   "why": "Establishes thought leadership on neurodiversity ROI to HR leaders exploring wellbeing initiatives."
   },
   {
    "site": "Spring Health",
@@ -3130,20 +3090,6 @@
   },
   {
    "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/how-innovative-mental-health-solutions-drive-utilization",
-   "title": "How innovative EAPs break down barriers to mental health and drive up utilization",
-   "date": "2026-11-10T18:34:32+00:00",
-   "kind": "bulk",
-   "published": "2025-10-09T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "comparing",
-   "topic": "EAP utilization barriers mental health",
-   "search": "how to increase EAP utilization rates",
-   "why": "Positions Spring Health's EAP against traditional models by showing higher utilization rates and better outcomes."
-  },
-  {
-   "site": "Spring Health",
    "url": "https://www.springhealth.com/blog/how-leaders-can-be-allies-to-black-employees",
    "title": "Reframing Rest: 7 Ways Leaders Can Be Allies to Black Employees",
    "date": "2026-11-10T18:34:22+00:00",
@@ -3197,20 +3143,6 @@
    "topic": "Culturally competent mental healthcare for employees",
    "search": "culturally competent mental health therapy",
    "why": "Shows real employee transformation to build trust with HR buyers."
-  },
-  {
-   "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/how-innovative-eaps-stack-up-against-traditional",
-   "title": "EAPs: How Innovative Solutions Stack Up Against Traditional Ones",
-   "date": "2026-11-10T18:34:17+00:00",
-   "kind": "bulk",
-   "published": "2022-05-31T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "EAPs traditional vs innovative",
-   "search": "traditional EAP vs innovative EAP",
-   "why": "Positions Spring Health's EAP against legacy competitors to persuade evaluating HR leaders."
   },
   {
    "site": "Spring Health",
@@ -3536,20 +3468,6 @@
   },
   {
    "site": "Lyra Health",
-   "url": "https://www.lyrahealth.com/blog/flow-state/",
-   "title": "Re-Imagining Flow State at Work: Boosting Performance in the Age of AI",
-   "date": "2026-11-09T16:21:49+00:00",
-   "kind": "updated",
-   "published": "2026-09-29T18:34:58+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Flow state productivity employee wellbeing",
-   "search": "how to achieve flow state at work",
-   "why": "Educates employers on boosting employee focus and performance amid AI adoption."
-  },
-  {
-   "site": "Lyra Health",
    "url": "https://www.lyrahealth.com/resources/report/2027-workforce-mental-health-trends-report-for-benefit-consultants/",
    "title": "2027 Workforce Mental Health Trends Report for Benefit Consultants",
    "date": "2026-11-09T16:21:49+00:00",
@@ -3687,20 +3605,6 @@
    "topic": "Employer mental health benefits platform",
    "search": "mental health benefits for employees",
    "why": "Converts HR buyers ready to deploy employee mental health solutions."
-  },
-  {
-   "site": "Lyra Health",
-   "url": "https://www.lyrahealth.com/world-mental-health-day/",
-   "title": "2026 World Mental Health Day",
-   "date": "2026-11-02T15:55:26+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "landing",
-   "stage": "learning",
-   "topic": "World Mental Health Day resources",
-   "search": "World Mental Health Day workplace",
-   "why": "Builds thought leadership while capturing interest during mental health awareness season."
   },
   {
    "site": "Lyra Health",
@@ -4277,20 +4181,6 @@
    "why": "Builds trust by offering emotional support content relevant to employee wellbeing audiences."
   },
   {
-   "site": "Lyra Health",
-   "url": "https://www.lyrahealth.com/webinar/bc-trends/",
-   "title": "The 2027 Playbook: Advising Clients When Mental Health Is a Performance Strategy",
-   "date": "2026-10-26T13:05:13+00:00",
-   "kind": "new",
-   "published": "2026-10-20T03:03:12+00:00",
-   "first_seen": "2026-10-26T13:05:13+00:00",
-   "type": "opinion",
-   "stage": "comparing",
-   "topic": "Mental health trends workforce strategy",
-   "search": "mental health benefits strategy 2027",
-   "why": "Positions Lyra as thought leader on workforce mental health ROI to benefit consultants evaluating vendors."
-  },
-  {
    "site": "Spring Health",
    "url": "https://www.springhealth.com/solutions/for-employers",
    "title": "Comprehensive Mental Health Solutions for Employers | Spring Health",
@@ -4401,20 +4291,6 @@
    "topic": "Addressing workplace loneliness and connection",
    "search": "how to reduce loneliness at work",
    "why": "Establishes Spring Health as thought leader on workplace mental health trends."
-  },
-  {
-   "site": "Spring Health",
-   "url": "https://www.springhealth.com/blog/holiday-stress",
-   "title": "A Therapist’s Guide for Surviving Holiday Stress",
-   "date": "2026-10-16T23:53:29+00:00",
-   "kind": "bulk",
-   "published": "2023-11-03T00:00:00+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Managing holiday stress at work",
-   "search": "how to manage holiday stress workplace",
-   "why": "Educates HR leaders on supporting employees through holidays, positioning Spring Health as workplace mental health expert."
   },
   {
    "site": "Lyra Health",
@@ -4589,7 +4465,7 @@
    "url": "https://www.lyrahealth.com/resources/guide/2026-world-mental-health-day-toolkit/",
    "title": "2026 World Mental Health Day Toolkit",
    "date": "2026-10-09T23:39:02+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-09T23:39:02+00:00",
    "first_seen": "2026-10-20T01:20:12+00:00",
    "type": "landing",
@@ -4863,104 +4739,6 @@
    "topic": "Workday mental health partnership integration",
    "search": "Lyra Workday mental health integration",
    "why": "Showcases integrated solution for Workday customers evaluating mental health platforms."
-  },
-  {
-   "site": "Lyra Health",
-   "url": "https://www.lyrahealth.com/webinar-on-demand/complex-care/",
-   "title": "When Mental Health Needs Get Complex: Is Your Benefit Ready?",
-   "date": "2026-10-01T18:28:10+00:00",
-   "kind": "updated",
-   "published": "2026-09-14T20:28:47+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "complex mental health care pathways",
-   "search": "mental health benefits gaps connected care",
-   "why": "Positions Lyra's integrated approach to benefits leaders evaluating mental health solutions."
-  },
-  {
-   "site": "Talkspace for Business",
-   "url": "https://business.talkspace.com/physicians",
-   "title": "Mental Health Referral Service for Physicians | Talkspace",
-   "date": "2026-10-01T18:26:42+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Mental health referral service for physicians",
-   "search": "therapy referral service for doctors",
-   "why": "Converts physicians into referral partners by showcasing insurance coverage and clinical outcomes."
-  },
-  {
-   "site": "Lyra Health",
-   "url": "https://www.lyrahealth.com/employers/",
-   "title": "Employers",
-   "date": "2026-10-01T15:38:04+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Employer mental health benefits",
-   "search": "employee mental health benefits platform",
-   "why": "Converts HR buyers by showing ROI, clinical outcomes, and productivity gains with demo CTA."
-  },
-  {
-   "site": "Talkspace for Business",
-   "url": "https://business.talkspace.com/webinars/suicide-prevention-webinar",
-   "title": "Suicide Prevention Webinar",
-   "date": "2026-09-29T16:35:25+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "news",
-   "stage": "learning",
-   "topic": "Suicide prevention webinar",
-   "search": "suicide prevention webinar",
-   "why": "Establishes expertise in mental health crisis support for HR buyers."
-  },
-  {
-   "site": "Talkspace for Business",
-   "url": "https://business.talkspace.com/webinars/world-mental-health-day-webinar",
-   "title": "World Mental Health Day Webinar",
-   "date": "2026-09-29T16:35:25+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "news",
-   "stage": "learning",
-   "topic": "World Mental Health Day webinar",
-   "search": "world mental health day webinar",
-   "why": "Builds authority on mental health while promoting webinar attendance and brand awareness."
-  },
-  {
-   "site": "Lyra Health",
-   "url": "https://www.lyrahealth.com/resources/report/beyond-the-benefit-connecting-workforce-mental-health-and-business-performance/",
-   "title": "Beyond the Benefit: Connecting Workforce Mental Health and Business Performance",
-   "date": "2026-09-28T19:54:54+00:00",
-   "kind": "unknown",
-   "published": "2026-09-28T19:54:54+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "research",
-   "stage": "comparing",
-   "topic": "workforce mental health business impact",
-   "search": "mental health employee benefits ROI",
-   "why": "Provides CFO-focused research validating mental health investment ROI to buyers comparing solutions."
-  },
-  {
-   "site": "Lyra Health",
-   "url": "https://www.lyrahealth.com/webinar-on-demand/manager-squeeze/",
-   "title": "The Manager Squeeze: Why Performance and Well-Being Can’t Be Solved Separately",
-   "date": "2026-09-28T16:38:39+00:00",
-   "kind": "unknown",
-   "published": "2026-09-28T16:38:39+00:00",
-   "first_seen": "2026-10-20T01:20:12+00:00",
-   "type": "opinion",
-   "stage": "comparing",
-   "topic": "Manager stress mental health support",
-   "search": "manager mental health employer benefits",
-   "why": "Positions Lyra's integrated approach to manager wellbeing against siloed L&D and benefits solutions."
   }
  ],
  "history": [
@@ -5249,6 +5027,54 @@
      "updated": 2,
      "removed": 0,
      "pages": 792
+    }
+   }
+  },
+  {
+   "week": "2026-W49",
+   "date": "2026-11-30T19:15:10+00:00",
+   "sites": {
+    "Spring Health": {
+     "new": 2,
+     "updated": 30,
+     "removed": 0,
+     "pages": 777
+    },
+    "Lyra Health": {
+     "new": 0,
+     "updated": 3,
+     "removed": 8,
+     "pages": 815
+    },
+    "Modern Health": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 208
+    },
+    "Headspace for Work": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Calm Business": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Talkspace for Business": {
+     "new": 0,
+     "updated": 1,
+     "removed": 0,
+     "pages": 353
+    },
+    "TELUS Health (LifeWorks)": {
+     "new": 1,
+     "updated": 1,
+     "removed": 0,
+     "pages": 793
     }
    }
   }

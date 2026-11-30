@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Employer-sponsored mental health and wellbeing benefits for the workplace",
   "you": "Spring Health",
-  "generated": "2026-11-23T18:12:29+00:00",
+  "generated": "2026-11-30T19:17:00+00:00",
   "state_updated": "2026-10-20T01:20:12+00:00",
   "repo": "nico497/Spring-health"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Spring Health",
-   "tracked": 777,
-   "considered": 719,
+   "tracked": 778,
+   "considered": 720,
    "own_pricing": null,
    "hubs": [
     "https://www.springhealth.com/case-studies",
@@ -92,7 +92,7 @@
   },
   {
    "name": "TELUS Health (LifeWorks)",
-   "tracked": 1197,
+   "tracked": 1198,
    "considered": 595,
    "own_pricing": null,
    "hubs": []
@@ -119,7 +119,7 @@
  "excluded": {
   "webinars, glossary, events and category pages": 269,
   "templated pages": 560,
-  "translated pages": 197
+  "translated pages": 198
  },
  "pages": [
   {
