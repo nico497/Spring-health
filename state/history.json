@@ -335,6 +335,54 @@
      "pages": 793
     }
    }
+  },
+  {
+   "week": "2026-W50",
+   "date": "2026-12-07T19:36:47+00:00",
+   "sites": {
+    "Spring Health": {
+     "new": 3,
+     "updated": 24,
+     "removed": 2,
+     "pages": 779
+    },
+    "Lyra Health": {
+     "new": 4,
+     "updated": 9,
+     "removed": 0,
+     "pages": 819
+    },
+    "Modern Health": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 208
+    },
+    "Headspace for Work": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Calm Business": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Talkspace for Business": {
+     "new": 0,
+     "updated": 3,
+     "removed": 0,
+     "pages": 353
+    },
+    "TELUS Health (LifeWorks)": {
+     "new": 6,
+     "updated": 1,
+     "removed": 0,
+     "pages": 799
+    }
+   }
   }
  ]
 }
