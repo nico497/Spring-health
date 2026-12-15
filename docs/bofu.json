@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Employer-sponsored mental health and wellbeing benefits for the workplace",
   "you": "Spring Health",
-  "generated": "2026-12-07T19:38:33+00:00",
+  "generated": "2026-12-15T01:49:11+00:00",
   "state_updated": "2026-10-20T01:20:12+00:00",
   "repo": "nico497/Spring-health"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Spring Health",
-   "tracked": 782,
-   "considered": 724,
+   "tracked": 785,
+   "considered": 727,
    "own_pricing": null,
    "hubs": [
     "https://www.springhealth.com/case-studies",
@@ -53,8 +53,8 @@
   },
   {
    "name": "Lyra Health",
-   "tracked": 831,
-   "considered": 791,
+   "tracked": 834,
+   "considered": 794,
    "own_pricing": null,
    "hubs": [
     "https://www.lyrahealth.com/customer-stories/"
@@ -62,7 +62,7 @@
   },
   {
    "name": "Modern Health",
-   "tracked": 363,
+   "tracked": 366,
    "considered": 56,
    "own_pricing": null,
    "hubs": [
@@ -85,8 +85,8 @@
   },
   {
    "name": "Talkspace for Business",
-   "tracked": 353,
-   "considered": 334,
+   "tracked": 355,
+   "considered": 336,
    "own_pricing": null,
    "hubs": []
   },
@@ -117,8 +117,8 @@
   "Optum EAP"
  ],
  "excluded": {
-  "webinars, glossary, events and category pages": 269,
-  "templated pages": 560,
+  "webinars, glossary, events and category pages": 271,
+  "templated pages": 561,
   "translated pages": 204
  },
  "pages": [
