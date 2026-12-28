@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Employer-sponsored mental health and wellbeing benefits for the workplace",
   "you": "Spring Health",
-  "generated": "2026-12-21T15:26:27+00:00",
+  "generated": "2026-12-28T16:43:29+00:00",
   "state_updated": "2026-10-20T01:20:12+00:00",
   "repo": "nico497/Spring-health"
  },
@@ -53,8 +53,8 @@
   },
   {
    "name": "Lyra Health",
-   "tracked": 835,
-   "considered": 795,
+   "tracked": 836,
+   "considered": 796,
    "own_pricing": null,
    "hubs": [
     "https://www.lyrahealth.com/customer-stories/"
